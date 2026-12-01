@@ -44,7 +44,7 @@ class Domino:
         print(f"Możliwe ruchy: {valid_moves}")
         while True:
             try:
-                move_index = int(input("Wybierz indeks kamienia do zagrania: "))
+                move_index = int(input("Wybierz numer kamienia do zagrania: "))
                 if valid_moves[move_index] in valid_moves:
                     move = valid_moves[move_index]
                     break
